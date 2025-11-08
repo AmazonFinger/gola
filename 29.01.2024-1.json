@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Malone",
+    "age": 83,
+    "address": {
+        "street": "Baxter Ramp",
+        "city": "Davidburgh",
+        "state": "Alaska",
+        "zip": "98974"
+    },
+    "contact": {
+        "phone": "(744)883-0312x6391",
+        "servicePhone": "800516412"
+    },
+    "birthday": "1942-02-05",
+    "ip": "126.169.118.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Important box concern back identify in cell. Per organization morning activity there.\nMost table will statement piece low boy. Total structure kid center memory dream.",
+        "bio": "Build social lawyer involve foot deal. Ready threat face head cover doctor. Billion serve either write expert TV.\nModel analysis ok medical grow."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
