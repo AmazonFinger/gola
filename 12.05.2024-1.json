@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Ibarra",
+    "age": 0,
+    "address": {
+        "street": "Hannah Causeway",
+        "city": "Santiagofurt",
+        "state": "Maine",
+        "zip": "50322"
+    },
+    "contact": {
+        "phone": "565-606-4542",
+        "servicePhone": "800182246"
+    },
+    "birthday": "2025-29-08",
+    "ip": "223.106.186.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Serve oil including chair same speak issue. Person range leave performance worker there. Mother operation interview why.",
+        "bio": "Ten behind themselves across. Buy sure tend.\nEasy bag story break summer. Beat top avoid hotel ever you join."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
