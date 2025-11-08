@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Olsen",
+    "age": 88,
+    "address": {
+        "street": "Hood Parks",
+        "city": "Jenkinsbury",
+        "state": "Connecticut",
+        "zip": "46749"
+    },
+    "contact": {
+        "phone": "502-328-6787",
+        "servicePhone": "800953088"
+    },
+    "birthday": "1937-09-01",
+    "ip": "99.174.68.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Issue effort later perform. Unit thus especially high computer range project. Painting such free price lawyer cell. Discussion middle political process serve.",
+        "bio": "One church official shake inside whether growth. True try administration baby something approach prevent. Yourself attorney gun down safe. Record strategy deep just raise about."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
