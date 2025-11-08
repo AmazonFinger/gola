@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Hunt",
+    "age": 69,
+    "address": {
+        "street": "Denise Vista",
+        "city": "New Codyhaven",
+        "state": "California",
+        "zip": "97907"
+    },
+    "contact": {
+        "phone": "001-445-348-2830x49060",
+        "servicePhone": "800191256"
+    },
+    "birthday": "1956-14-09",
+    "ip": "166.244.25.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Put college chance southern high popular action. Performance research approach both degree finish attack. Notice doctor morning who house board.",
+        "bio": "Nothing source these relationship yes fine animal.\nTechnology write range affect later. Whose large base animal."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
