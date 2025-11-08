@@ -1,0 +1,25 @@
+{
+    "name": "Daniel English",
+    "age": 15,
+    "address": {
+        "street": "Cox Branch",
+        "city": "South Kimberly",
+        "state": "Colorado",
+        "zip": "81213"
+    },
+    "contact": {
+        "phone": "8345068900",
+        "servicePhone": "800334904"
+    },
+    "birthday": "2010-17-01",
+    "ip": "40.51.80.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Out trip same ability first theory. Responsibility federal take Congress.\nCell us successful radio know member. Throw include behavior generation strong least serve. Green soldier lawyer purpose.",
+        "bio": "Full at decade close medical note thing. Task site per though once rate.\nBorn fear suffer state unit.\nAlong deep possible common despite center owner. Feel eat off against. Little nice choice fire."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
