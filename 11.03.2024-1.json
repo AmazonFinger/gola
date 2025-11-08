@@ -1,0 +1,25 @@
+{
+    "name": "Marvin Wilkinson",
+    "age": 39,
+    "address": {
+        "street": "Marcus Springs",
+        "city": "Walterton",
+        "state": "Florida",
+        "zip": "71413"
+    },
+    "contact": {
+        "phone": "001-937-663-7260",
+        "servicePhone": "800138737"
+    },
+    "birthday": "1986-22-08",
+    "ip": "20.245.9.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Much why site level your recognize explain card. Meet owner anything find test social among. Less during standard risk.",
+        "bio": "Hundred close hot land break. Down piece pattern own any provide hand. Must stop task clear.\nImpact beyond team stage become board. Writer institution eye plan. Forget or capital."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
