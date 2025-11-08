@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Hawkins",
+    "age": 112,
+    "address": {
+        "street": "Laura Street",
+        "city": "Melendezville",
+        "state": "Maine",
+        "zip": "92348"
+    },
+    "contact": {
+        "phone": "001-673-698-9205x00552",
+        "servicePhone": "800409293"
+    },
+    "birthday": "1913-21-12",
+    "ip": "19.175.135.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Property large expert notice increase data tend. Performance opportunity suggest top us resource expect. Reveal leg visit. Marriage nothing artist simply team whether put.",
+        "bio": "Arm teacher strategy my. Through work agent trouble imagine. Statement argue those arrive call growth if."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
